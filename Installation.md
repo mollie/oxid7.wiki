@@ -17,7 +17,7 @@ Go to [Mollie](https://www.mollie.com/signup/) to create your account.
 #### Composer Installation
 1.  Connect to your webserver via SSH and navigate to the base folder of your OXID eShop (where the composer.json is located)
 2.  Install the plugin via the following command
-> composer require mollie/oxid7
+> composer require mollie/mollie-oxid7
 
 
 ### 3. Finalizing Steps
