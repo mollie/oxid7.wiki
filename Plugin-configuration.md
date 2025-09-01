@@ -21,6 +21,15 @@ Please configure these settings to make sure the communication from and to Molli
 | Remove deactivated payment types | | Activating this option removes the payment types from the frontend payment selection which are not activated in the Mollie Dashboard and thus would result in an error. |
 | Show icons | | Activate this option, if yo want to show payment icons in the checkout |
 
+### Refunds
+
+Here you can activate the "Automatic refund for order cancellation".
+
+If active and an order is cancelled, either by manuel action in the Oxid admin or over the cronjob, an automatic refund will be issued for an already captured order, or the existing authorization will be voided. 
+
+This function is only available for orders, which where created via the **Payments API**.
+ 
+
 
 ### Status Mapping
 These settings are related to orders and help you to configure your payment flow and how you want to treat orders.
