@@ -23,7 +23,7 @@ Here we will guide you through the need to knows about the plugin for OXID 7.
 - [EPS](EPS)
 - [Giftcard](Giftcard)
 - [Giropay](Giropay)
-- [iDEAL](iDEAL)
+- [iDeal | Wero](iDEAL-%7C-Wero)
 - [in3](in3)
 - [KBC/CBC Payment](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
