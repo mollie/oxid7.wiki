@@ -99,6 +99,7 @@ The notice is displayed below the buttons.
 
 You can enable Apple Pay, Google Pay and PayPal Express individually by using the "Show as express button" checkbox within the payment method settings in OXID.
 
+The "Mollie Express Components" are only available in Mollie's live mode (not in test mode).
 
 ### PayPal
 
