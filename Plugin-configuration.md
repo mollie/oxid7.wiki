@@ -115,7 +115,9 @@ Here you can set the "Wait time for the final payment status on return (millisec
 Wero often reports a declined payment to Mollie only shortly after the customer was redirected back to the shop. 
 As long as the status is not final yet, the module requests it again until this wait time has passed. 
 If the payment is declined within this time, the customer is sent back to the payment selection instead of the order confirmation. 
+
 2000 = default
+
 0 = disabled
 
 ### Alternative payment logos
