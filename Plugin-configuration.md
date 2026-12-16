@@ -97,7 +97,7 @@ You can activate the "Mollie Express Components" by enabling the following setti
 The Setting "Show hint text about terms and conditions and right of withdrawal below the express buttons" is used to show a notice containing links to the "oxagb" and "oxrightofwithdrawal" CMS pages. This may be important for legal reasons, as express payment methods bypass the order summary page—the point where users typically confirm their agreement to the terms and conditions.
 The notice is displayed below the buttons.
 
-You can enable Apple Pay, Google Pay, and PayPal Express individually by using the "Show as express button" checkbox within the payment method settings in OXID.
+You can enable Apple Pay, Google Pay and PayPal Express individually by using the "Show as express button" checkbox within the payment method settings in OXID.
 
 
 ### PayPal
